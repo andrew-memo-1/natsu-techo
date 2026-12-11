@@ -512,7 +512,7 @@ header.hd.winter .tagline{color:#F7EFE6}
       map + link + (l.jump?'<div class="maplink" data-link><a href="#'+esc(l.jump.to)+'" data-jump="'+esc(l.jump.to)+'">'+esc(l.jump.label)+'</a></div>':'') + (l.memo?'<div class="meta">'+esc(l.memo)+'</div>':'') +'</div></div>';
   }
 
-  var OCCASIONAL = ['event','release','special','mag','dvd','shop'];
+  var OCCASIONAL = ['event','release','special','mag','dvd','shop','visit'];
   function endOf(l){ return l.until||l.date; }
   function render(){
     var t = todayStr();
