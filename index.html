@@ -478,7 +478,7 @@ header.hd.winter .tagline{color:#F7EFE6}
     var nd=new Date(), md=nd.getFullYear()+'-'+('0'+(nd.getMonth()+1)).slice(-2)+'-'+('0'+nd.getDate()).slice(-2), cm='';
     COSTUMES.forEach(function(r){ if(md>=r[0] && md<=r[1]) cm=r[2]; });
     var q=(location.search.match(/[?&]costume=(\w+)/)||[])[1]; if(q && (q==='normal' || COSTUMES.some(function(r){return r[2]===q;}))) cm=(q==='normal'?'':q); var SHOW_ANIM=true; if (!SHOW_ANIM && !q) { document.querySelector('header.hd').classList.add('noanim'); cm=''; } if (cm) { document.querySelector('.girl').classList.add(cm); document.querySelector('header.hd').classList.add(cm); } } catch(e){}
-  var TYPES = {live:'ライブ',photo:'撮影会',visit:'パチンコ',web:'チェキ屋',cheki:'チェキ会',mag:'掲載誌',dvd:'新作DVD',release:'リリイベ',shop:'コラボアイテム',special:'1日店長',event:'オフ会'};
+  var TYPES = {live:'ライブ',photo:'撮影会',visit:'パチンコ',cheki:'チェキ会',web:'チェキ屋',mag:'掲載誌',dvd:'新作DVD',release:'リリイベ',shop:'コラボアイテム',special:'1日店長',event:'オフ会'};
   var filter = 'all', editingId = null, artifactApi = null, canEditPage = false, delArmed = false;
   try { filter = localStorage.getItem('natsu-filter') || 'all'; } catch(e){}
   if (filter!=='all' && !TYPES[filter]) filter='all';
